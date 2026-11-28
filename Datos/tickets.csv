@@ -1,0 +1,37 @@
+idTicket,idUsuario,descripcion,nivelPrioridad,estado,fechaCreacion,idTecnico
+1,123321,[Otros] no puedo cambiar la contraseña,Media,Resuelto,2026-11-12 09:43:08,1
+2,123321,[Conexion] Cuenta,Alta,Resuelto,2026-11-12 15:47:09,1
+3,256314,[Plataforma] necesito un tutorial de como usar la plataforma,Media,Resuelto,2026-11-13 10:26:08,3
+4,9635,[Pagos] no se cuales son los medios de pago,Alta,Resuelto,2026-11-13 14:48:07,1
+5,789123,[Conexion] Error de conexion al servidor en partida clasificatoria,Alta,En proceso,2026-11-13 19:05:12,2
+6,456123,[Videojuego] Cuelgue inesperado al cargar el mapa de Namek,Critica,En proceso,2026-11-14 11:10:45,4
+7,852963,[Cuenta] No puedo vincular mi cuenta con la plataforma,Media,Pendiente,2026-11-14 17:15:30,5
+8,159357,[Pagos] Cobro duplicado en la compra del pase de batalla,Alta,En proceso,2026-11-15 09:20:10,6
+9,357951,[Rendimiento] Caida severa de FPS al usar habilidades de energia,Baja,Pendiente,2026-11-15 12:25:00,7
+10,753159,[Seguridad] Intento de acceso no autorizado desde otra IP,Critica,Resuelto,2026-11-15 16:30:18,8
+11,951753,[Instalacion] El instalador se queda congelado en 99%,Media,En proceso,2026-11-15 20:35:42,9
+12,123321,[Plataforma] Problemas para visualizar la lista de amigos,Baja,Pendiente,2026-11-16 10:40:05,2
+13,456789,[Otros] Error de traduccion en la interfaz del lobby,Baja,Resuelto,2026-11-16 15:45:19,3
+14,987654,[Videojuego] Recompensa de torneo no recibida en el inventario,Alta,Pendiente,2026-11-16 19:50:00,5
+15,112233,[Cuenta] No llega el codigo de verificacion al correo,Alta,En proceso,2026-11-17 09:10:00,10
+16,223344,[Conexion] Ping elevado en servidores de Sudamerica,Media,Pendiente,2026-11-17 11:25:15,11
+17,334455,[Pagos] Error al procesar pago con tarjeta de debito,Critica,En proceso,2026-11-17 14:40:30,12
+18,445566,[Seguridad] Solicitud de activacion de autenticacion en dos pasos,Baja,Resuelto,2026-11-17 17:05:12,13
+19,556677,[Instalacion] Falta archivo DLL al ejecutar el lanzador,Alta,Pendiente,2026-11-17 21:20:44,14
+20,667788,[Rendimiento] Consumo excesivo de memoria RAM en modo ventana,Media,En proceso,2026-11-18 10:45:00,15
+21,778899,[Videojuego] Bug visual en las animaciones de combate final,Baja,Resuelto,2026-11-18 16:00:19,16
+22,889900,[Plataforma] No se sincronizan los logros obtenidos en PC,Media,Pendiente,2026-11-19 09:15:33,17
+23,990011,[Cuenta] Recuperacion de cuenta antigua por cambio de telefono,Alta,En proceso,2026-11-19 12:30:50,18
+24,123321,[Pagos] Consulta sobre reembolso de suscripcion mensual,Media,Resuelto,2026-11-19 15:00:10,10
+25,256314,[Conexion] Desconexion aleatoria al finalizar partidas,Alta,Pendiente,2026-11-19 19:15:25,11
+26,789123,[Videojuego] Error al cargar partida guardada en la nube,Critica,En proceso,2026-11-20 10:30:40,12
+27,456123,[Seguridad] Reporte de jugador usando software externo,Alta,Resuelto,2026-11-20 14:45:55,13
+28,852963,[Instalacion] Actualizacion bloqueada por falta de permisos,Baja,Pendiente,2026-11-20 18:00:12,14
+29,159357,[Rendimiento] Pantalla negra al cambiar resolucion de video,Alta,En proceso,2026-11-21 11:15:28,15
+30,357951,[Plataforma] Error al editar el perfil y avatar de usuario,Baja,Resuelto,2026-11-21 17:30:45,16
+31,753159,[Otros] Sugerencia para agregar soporte de mando generico,Baja,Pendiente,2026-11-22 13:45:00,17
+32,951753,[Cuenta] Cambio de region de cuenta por mudanza internacional,Media,En proceso,2026-11-22 16:00:15,18
+33,100,[Pagos] Reclamo por precios altos de juegos,Critica,Resuelto,2026-11-24 17:17:13,1
+34,100,[Cuenta] Pregunta sobre cuantas cuentas puedo tener como maximo,Baja,Resuelto,2026-11-24 18:16:16,1
+35,100,[Conexion] Caida de un servidor de la empresa,Critica,Pendiente,2026-11-24 18:24:03,3
+36,789456,[Conexion] caída del servidor,Alta,Pendiente,2026-11-28 02:04:35,4

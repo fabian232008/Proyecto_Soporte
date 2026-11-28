@@ -1,0 +1,77 @@
+idAtencion,idTicket,descripcion,fechaAtencion
+1,1,Ticket registrado. Responsable: Sebastian.,2026-10-05 15:43:08
+2,1,Tecnico Sebastian: Se envio enlace de restablecimiento de contrasena al correo registrado.,2026-10-05 15:52:14
+3,1,Ticket resuelto.,2026-10-05 16:05:30
+4,2,Ticket registrado. Responsable: Sebastian.,2026-10-05 15:47:09
+5,2,Tecnico Sebastian: Se desbloqueo la cuenta y se reinicio la sesion en el servidor principal.,2026-10-05 16:12:40
+6,2,Ticket resuelto.,2026-10-05 16:25:00
+7,3,Ticket registrado. Responsable: Luis.,2026-10-05 20:26:08
+8,3,Tecnico Luis: Se compartio la guia de inicio rapido y el video tutorial de la plataforma.,2026-10-05 20:40:15
+9,3,Ticket resuelto.,2026-10-05 20:55:00
+10,4,Ticket registrado. Responsable: Sebastian.,2026-10-05 20:48:07
+11,4,Tecnico Sebastian: Se detallo al usuario los metodos disponibles (tarjeta Yape y transferencia).,2026-10-05 21:02:19
+12,4,Ticket resuelto.,2026-10-05 21:15:45
+13,5,Ticket registrado. Responsable: javier.,2026-10-05 21:05:12
+14,5,Tecnico javier: Revision inicial de latencia y perdida de paquetes en el servidor clasificatorio.,2026-10-05 21:18:30
+15,6,Ticket registrado. Responsable: Andrea.,2026-10-05 21:10:45
+16,7,Ticket registrado. Responsable: Diego Prado.,2026-10-05 21:15:30
+17,8,Ticket registrado. Responsable: Elena Morales.,2026-10-05 21:20:10
+18,8,Tecnico Elena Morales: Validacion del comprobante en la pasarela de pagos y solicitud de extorno.,2026-10-05 21:35:22
+19,9,Ticket registrado. Responsable: Gabriel Sotomayor.,2026-10-05 21:25:00
+20,10,Ticket registrado. Responsable: Camila Benitez.,2026-10-05 21:30:18
+21,10,Tecnico Camila Benitez: Bloqueo preventivo de cuenta y activacion de verificacion en dos pasos.,2026-10-05 21:34:50
+22,10,Ticket resuelto.,2026-10-05 22:01:00
+23,11,Ticket registrado. Responsable: Mateo Ramos.,2026-10-05 21:35:42
+24,11,Tecnico Mateo Ramos: Diagnostico de archivos corruptos en el paquete de instalacion.,2026-10-05 21:54:18
+25,12,Ticket registrado. Responsable: javier.,2026-10-05 21:40:05
+26,13,Ticket registrado. Responsable: Luis.,2026-10-05 21:45:19
+27,13,Tecnico Luis: Correccion del archivo de localizacion es-LA del lobby.,2026-10-05 22:10:00
+28,13,Ticket resuelto.,2026-10-05 22:20:15
+29,14,Ticket registrado. Responsable: Diego Prado.,2026-10-05 21:50:00
+30,15,Ticket registrado. Responsable: Valeria Mendoza.,2026-10-06 09:10:00
+31,15,Tecnico Valeria Mendoza: Verificacion de dominio en lista blanca y reenvio de token.,2026-10-06 09:20:00
+32,16,Ticket registrado. Responsable: Renato Vargas.,2026-10-06 09:25:15
+33,17,Ticket registrado. Responsable: SofíaCastillo.,2026-10-06 09:40:30
+34,17,Tecnico SofíaCastillo: Revision de rechazo bancario en pasarela de cobros.,2026-10-06 09:50:00
+35,18,Ticket registrado. Responsable: Andrés Paredes.,2026-10-06 10:05:12
+36,18,Tecnico Andrés Paredes: Configuracion exitosa de 2FA mediante aplicacion movil.,2026-10-06 10:15:00
+37,18,Ticket resuelto.,2026-10-06 10:25:00
+38,19,Ticket registrado. Responsable: Lucía Fernández.,2026-10-06 10:20:44
+39,20,Ticket registrado. Responsable: Carlos Huamán.,2026-10-06 10:45:00
+40,20,Tecnico Carlos Huamán: Perfilado de memoria y ajuste de parametros de renderizado.,2026-10-06 11:00:00
+41,21,Ticket registrado. Responsable: Daniela Ríos.,2026-10-06 11:00:19
+42,21,Tecnico Daniela Ríos: Parche aplicado en el controlador de animaciones de combate.,2026-10-06 11:12:00
+43,21,Ticket resuelto.,2026-10-06 11:20:00
+44,22,Ticket registrado. Responsable: Miguel Ángel Torres.,2026-10-06 11:15:33
+45,23,Ticket registrado. Responsable: Paula Salazar.,2026-10-06 11:30:50
+46,23,Tecnico Paula Salazar: Validacion de identidad del titular para desvincular telefono anterior.,2026-10-06 11:45:00
+47,24,Ticket registrado. Responsable: Valeria Mendoza.,2026-10-06 12:00:10
+48,24,Tecnico Valeria Mendoza: Devolucion aprobada segun politica de 24 horas.,2026-10-06 12:10:00
+49,24,Ticket resuelto.,2026-10-06 12:20:00
+50,25,Ticket registrado. Responsable: Renato Vargas.,2026-10-06 12:15:25
+51,26,Ticket registrado. Responsable: SofíaCastillo.,2026-10-06 12:30:40
+52,26,Tecnico SofíaCastillo: Restauracion de respaldo de partida desde el servidor de nube.,2026-10-06 12:42:00
+53,27,Ticket registrado. Responsable: Andrés Paredes.,2026-10-06 12:45:55
+54,27,Tecnico Andrés Paredes: Revision de telemetria antitrampas y sancion aplicada.,2026-10-06 12:55:00
+55,27,Ticket resuelto.,2026-10-06 13:05:00
+56,28,Ticket registrado. Responsable: Lucía Fernández.,2026-10-06 13:00:12
+57,29,Ticket registrado. Responsable: Carlos Huamán.,2026-10-06 13:15:28
+58,29,Tecnico Carlos Huamán: Restablecimiento de archivo de configuracion grafica por defecto.,2026-10-06 13:28:00
+59,30,Ticket registrado. Responsable: Daniela Ríos.,2026-10-06 13:30:45
+60,30,Tecnico Daniela Ríos: Limpieza de cache CDN para permitir actualizacion de avatar.,2026-10-06 13:40:00
+61,30,Ticket resuelto.,2026-10-06 13:50:00
+62,31,Ticket registrado. Responsable: Miguel Ángel Torres.,2026-10-06 13:45:00
+63,32,Ticket registrado. Responsable: Paula Salazar.,2026-10-06 14:00:15
+64,32,Tecnico Paula Salazar: Verificacion de residencia para migracion de servidor regional.,2026-10-06 14:12:00
+65,6,Tecnico Andrea: Se revisaron los logs del mapa de Namek,2026-11-24 12:12:30
+66,32,Tecnico Paula Salazar: No recuerdo mi contraseña para logearme,2026-11-24 12:26:46
+67,33,Ticket registrado. Responsable: Sebastian.,2026-11-24 17:17:13
+68,33,Tecnico Sebastian: Se atiende el reclamo sobre precios altos de juegos,2026-11-24 17:20:44
+69,33,Ticket resuelto.,2026-11-24 17:20:46
+70,34,Ticket registrado. Responsable: Sebastian.,2026-11-24 18:16:16
+71,34,Tecnico Sebastian: Se responde la consulta sobre la cantidad maxima de cuentas permitidas,2026-11-24 18:16:54
+72,34,Ticket resuelto.,2026-11-24 18:16:56
+73,35,Ticket registrado. Responsable: Luis.,2026-11-24 18:24:03
+74,6,Tecnico Andrea: Ya se revisaron los logs del mapa de Namek,2026-11-26 23:31:39
+75,36,Ticket registrado. Responsable: Andrea.,2026-11-28 02:04:35
+76,6,Tecnico Andrea: ya se revisaron los logs del mapa de Namek,2026-11-28 02:04:42
